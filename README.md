@@ -24,7 +24,7 @@
 2. **Go to File → Add Package Dependencies.**
 3. **Enter the repository URL above in the search box:**  
    `https://github.com/investwell-tools/mint-ios-sdk`
-4. **Configure the dependency rule: “Up to Next Major Version” or “Exact Version” — set to 1.1.2 (or latest release).**
+4. **Configure the dependency rule: “Up to Next Major Version” or “Exact Version” — set to 1.1.3 (or latest release).**
 5. **Select both `MintFrameworks` and `MintSDK` and add them to your application target.**
 6. **Click Add Package.**
 
@@ -108,7 +108,7 @@ class HomeViewController: UIViewController {
 2. **Select the root `Runner` project in the left project navigator.**
 3. **Select the Package Dependencies tab.**
 4. **Click + and enter:** `https://github.com/investwell-tools/mint-ios-sdk`
-5. **Set the version to 1.1.2 and add `MintFrameworks` and `MintSDK` to the Runner target.**
+5. **Set the version to 1.1.3 and add `MintFrameworks` and `MintSDK` to the Runner target.**
 
 ### **Step 2: Update ios/Runner/AppDelegate.swift**
 
